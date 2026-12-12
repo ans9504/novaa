@@ -1,0 +1,41 @@
+
+
+body 
+{
+background-color: white;
+background-image: ('https://img.magnific.com/free-photo/white-gypsum-wall_1194-6990.jpg?semt=ais_hybrid&w=740&q=80')
+margin: 0;
+padding: 0;
+}
+
+p 
+{
+
+font-size: 110%;
+font-family:sans-serif;
+color: black;
+}
+
+h1
+{
+font-size: 200%;
+font-family: Arial, Helvetica, Geneva, Swiss, sans-serif;
+}
+
+.marginn
+{
+border: 2px solid black;
+
+margin: 40px;
+
+}
+
+.paddingg
+{
+border: 10px solid black;
+padding: 40px;
+}
+
+a:hover {
+  color: orange;
+}
