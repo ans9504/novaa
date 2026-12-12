@@ -1,0 +1,59 @@
+body 
+{
+background-color: white;
+background-image: ('https://img.magnific.com/free-photo/white-gypsum-wall_1194-6990.jpg?semt=ais_hybrid&w=740&q=80')
+margin: 0;
+padding: 0;
+}
+
+p 
+{
+
+font-size: 110%;
+font-family:sans-serif;
+color: black;
+}
+
+#buttons {
+
+width: 400px;
+height: auto;
+transform: translate(0px, 0px); 
+}
+
+
+.novawing_logo {
+margin-right: 50px;
+margin-top: 0px;
+transform: translate(1300px, 15px); 
+
+
+}
+#logo {
+    margin-right: 50px;
+margin-top: 0px;
+transform: translate(100px, 15px); 
+width: 200px;
+  height: auto;
+}
+
+#getintouch{
+width: 800px;
+height: auto;
+transform: translate(0px, 0px); 
+}
+
+#contactus{
+
+width: 500px;
+height: auto;
+transform: translate(0px, 50px); 
+
+}
+
+#table {
+
+    width: 800px;
+height: auto;
+transform: translate(500px, 0px); 
+}
